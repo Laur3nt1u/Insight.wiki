@@ -4,7 +4,7 @@ The process of getting the server started is identical to previous examples so I
 
 #### GameRegistration  
 
-When the server starts we add an OnConnected listener:  
+When the server starts we add an OnConnected listener:   
 
 ```cs
 insightTelepathyTransport.OnClientConnected.AddListener(SendGameRegistrationToGameManager);
