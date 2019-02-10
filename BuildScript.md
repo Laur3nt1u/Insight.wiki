@@ -13,4 +13,7 @@ StandaloneSpawner - ProcessSpawner that connects to a MasterServer.
 
 MasterServer - Basic MasterServer that only handles spawns processes.  
 MatchMaker - Full featured MasterServer.  
-  
+
+#### Example PlayerClients:  
+
+MatchMakingClient - Used with MatchMaker. Full featured GUI.  
