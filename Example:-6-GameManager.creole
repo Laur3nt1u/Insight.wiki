@@ -15,7 +15,11 @@ and here is where the message to the MasterServer goes out:
 private void SendGameRegistrationToGameManager()
 {
     Debug.Log("[GameRegistration] - registering with master");
-    client.Send((short)MsgId.RegisterGame, new RegisterGameMsg() { UniqueID = UniqueID, SceneName = GameScene , NetworkPort = NetworkPort, NetworkAddress = NetworkAddress});
+    client.Send((short)MsgId.RegisterGame, new RegisterGameMsg() { 
+        UniqueID = UniqueID, 
+        SceneName = GameScene , 
+        NetworkPort = NetworkPort, 
+        NetworkAddress = NetworkAddress});
 }
 ```
 
