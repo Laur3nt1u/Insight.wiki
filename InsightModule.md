@@ -2,7 +2,7 @@ To add functionality to a client or server use InsightModules. First add the Mod
 ![InsightClient](https://i.imgur.com/v4l3Jhc.png)  
 
 Next add each InsightModule as a child gameobject and component.  
--Screenshot-
+![ChildModules](https://i.imgur.com/4lOAJZE.png)  
 
 The module will be initialized when Insight starts. During this time you should register handlers, populate component references, and setup dependencies. Below is an empty example module:
 
