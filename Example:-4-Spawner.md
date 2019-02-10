@@ -1,11 +1,11 @@
 Now to the good stuff! The Spawner example is the first time we will need to use the [Build scripts]().  
 
 ### Required Builds:  
-1. Spawner  
+1. StandaloneSpawner  
 2. PlayerClient  
 3. BasicGameServer  
 
-Once built the start order would be Spawner first then PlayerClient. You can run either of those two from the Editor or the previously built applications. You will not need to manually start the BasicGameServer as it will be started by the Spawner after a SpawnRequest message is received from the PlayerClient.  
+Once built the start order would be StandaloneSpawner first then PlayerClient. You can run either of those two from the Editor or the previously built applications. You will not need to manually start the BasicGameServer as it will be started by the Spawner after a SpawnRequest message is received from the PlayerClient.  
 
 The player registers a handler for when it connects to the TelepathyTransport:  
 
