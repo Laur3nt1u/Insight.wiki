@@ -21,4 +21,6 @@ Provides support for horizontal scaling. You can setup many virtual servers that
 [6 GameManager](https://github.com/uweenukr/Insight/wiki/Example:-6-GameManager)  
 [WIP 7 MatchMaking](https://github.com/uweenukr/Insight/wiki/Example:-WIP-7-MatchMaker)  
 
+## Consolation:  
+[Consolation](https://github.com/mminer/consolation) is attached for visual debugging. It can be activated by pressing the ` tilde key. It should be removed before you release your game as it does eat up some resources.
 
