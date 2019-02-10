@@ -1,4 +1,4 @@
-## What does Insight even do?
+## What even is Insight?
 
 ### Simple Messaging  
 Allows you to send messages between a Client and Server so you dont have to handle byte arrays.  
