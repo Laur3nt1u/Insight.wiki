@@ -19,4 +19,22 @@ rivate void SendGameRegistrationToGameManager()
     }
 ```
 
+Once the message is received at the MasterServer its handled by the ServerGameManager Module:
+
+```cs
+    private void HandleRegisterGameMsg(InsightNetworkMessage netMsg)
+    {
+        RegisterGameMsg message = netMsg.ReadMessage<RegisterGameMsg>();
+
+        if (server.logNetworkMessages) { Debug.Log("Received GameRegistration request"); }
+
+        registeredGameServers.Add(new GameContainer() {
+            connectionId = netMsg.connectionId,
+            UniqueId = message.UniqueID,
+            SceneName = message.SceneName,
+            NetworkAddress = message.NetworkAddress,
+            NetworkPort = message.NetworkPort});
+    }
+```
+
 But wait where are we getting those pieces of data from? The ManagedGameServer also uses [InsightArgs](https://github.com/uweenukr/Insight/wiki/InsightArgs) to wire up variables passed from the ProcessSpawner. The UniqueID is set when the SpawnRequest is made, passed to the ProcessSpawner, loaded from InsightArgs, and then finally set in the GameRegistration module. This way we know the server actually started and is ready to receive players.  
