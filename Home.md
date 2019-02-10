@@ -1,4 +1,4 @@
-# What does Insight even do?
+## What does Insight even do?
 
 ### Simple Messaging  
 Allows you to send messages between a Client and Server so you dont have to handle byte arrays.  
@@ -11,4 +11,14 @@ You dont want to manually spawn and destroy games right? A process spawner will 
   
 ### MasterServer architecture  
 Provides support for horizontal scaling. You can setup many virtual servers that all report back to a central authority. Can also be used to provide load balancing.  
+
+## Examples:
+[1 SimpleConnection](https://github.com/uweenukr/Insight/wiki/Example:-1-SimpleConnection)  
+[2 Chat](https://github.com/uweenukr/Insight/wiki/Example:-2-Chat)  
+[3 Login](https://github.com/uweenukr/Insight/wiki/Example:-3-Login)  
+[4 Spawner](https://github.com/uweenukr/Insight/wiki/Example:-4-Spawner)  
+[5 MasterServer](https://github.com/uweenukr/Insight/wiki/Example:-6-GameManager)  
+[6 GameManager](https://github.com/uweenukr/Insight/wiki/Example:-6-GameManager)  
+[WIP 7 MatchMaking](https://github.com/uweenukr/Insight/wiki/Example:-WIP-7-MatchMaker)  
+
 
