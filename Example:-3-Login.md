@@ -5,7 +5,9 @@ The client sends a login request with a callback since its expecting a response 
 ```cs
 public void SendLoginMsg(string username, string password)
     {
-        client.Send((short)MsgId.Login, new LoginMsg() { AccountName = username, AccountPassword = Sha256(password) }, (callbackStatus, reader) =>
+        client.Send((short)MsgId.Login, new LoginMsg() { 
+            AccountName = username, 
+            AccountPassword = Sha256(password) }, (callbackStatus, reader) =>
         {
             if (callbackStatus == CallbackStatus.Ok)
             {
@@ -37,7 +39,10 @@ Once the message is received by the server it sends a response back via a callba
         
         if (server.logNetworkMessages) { Debug.Log("[InsightServer] - Login Received: " + message.AccountName + " / " + message.AccountPassword); }
 
-        registeredUsers.Add(new UserContainer() { username = message.AccountName, uniqueId = Guid.NewGuid().ToString(), connectionId = netMsg.connectionId});
+        registeredUsers.Add(new UserContainer() { 
+            username = message.AccountName, 
+            uniqueId = Guid.NewGuid().ToString(), 
+            connectionId = netMsg.connectionId});
 
         netMsg.Reply((short)MsgId.Status, new StatusMsg() { Text = "Login Sucessful!" });
     }
