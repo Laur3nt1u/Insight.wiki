@@ -2,7 +2,7 @@ The GameManager adds well...game management. This module has a [Dependency](http
 
 The process of getting the server started is identical to previous examples so I will not outline it here. The part piece to the puzzle are the following InsightModules.  
 
-### GameRegistration  
+### GameRegistration:  
 
 When the server starts we add an OnConnected listener:   
 
