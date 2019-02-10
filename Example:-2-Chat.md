@@ -5,7 +5,9 @@ Sending a chat message to the server:
 ```cs
 public void HandleSendChat()
 {
-    insight.Send((short)MsgId.Chat, new ChatMsg() { Origin = nameInput.text, Data = chatInput.text });
+    insight.Send((short)MsgId.Chat, new ChatMsg() { 
+        Origin = nameInput.text, 
+        Data = chatInput.text });
 
     chatInput.text = ""; //Clear out the previously entered text from the field
 }
