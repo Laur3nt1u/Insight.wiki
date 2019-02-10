@@ -1,1 +1,1 @@
-The first example scene shows the base minimum to get a connection between an InsightClient and InsightServer.  
+The first example scene shows the bare minimum to get a connection between an InsightClient and InsightServer.  
