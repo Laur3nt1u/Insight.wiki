@@ -18,7 +18,7 @@ public class ExampleModule : InsightModule
     public void Awake()
     {
         //Add references Dependancies to other modules in Start.
-        //AddDependency<ExampleDependancy>();
+        AddDependency<ExampleDependancy>();
     }
 
     public override void Initialize(InsightClient insight, ModuleManager manager)
