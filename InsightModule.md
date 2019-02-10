@@ -1,5 +1,5 @@
 To add functionality to a client or server use InsightModules. First add the ModuleManager component.  
-![InsightClient](https://imgur.com/v4l3Jhc)  
+![InsightClient](https://i.imgur.com/v4l3Jhc.png)  
 
 Next add each InsightModule as a child gameobject and component.  
 -Screenshot-
