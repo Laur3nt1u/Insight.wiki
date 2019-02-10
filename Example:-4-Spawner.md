@@ -1,4 +1,4 @@
-Now to the good stuff! The Spawner example is the first time we will need to use the [Build scripts]().  
+Now to the good stuff! The Spawner example is the first time we will need to use the [Build scripts](). This example is a StandaloneSpawner that does not use a MasterServer. It can be used to simply spawn additional BaseGameServers on demand.  
 
 #### Required Builds:  
 1. StandaloneSpawner  
