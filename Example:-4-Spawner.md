@@ -1,6 +1,6 @@
 Now to the good stuff! The Spawner example is the first time we will need to use the [Build scripts]().  
 
-### Required Builds:  
+#### Required Builds:  
 1. StandaloneSpawner  
 2. PlayerClient  
 3. BasicGameServer  
