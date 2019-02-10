@@ -2,20 +2,9 @@ The BuildScript helps automate the horizontal scaling process needed to setup a 
 
 ![ToolsMenu](https://i.imgur.com/Rpfi6sP.png)  
 
-#### Example GameServers:  
-
+RemoteSpawner - ProcessSpawner that connects to a MasterServer.  
 BasicGameServer - GameServer that does not connect to MasterServer.  
 ManagedGameServer - GameServer that registers to MasterServer on start.  
-
-#### Example Spawners:  
-
-RemoteSpawner - ProcessSpawner that connects to a MasterServer.
-
-#### Example MasterServers:  
-
-MasterServer - Basic MasterServer that only handles spawns processes.  
-MatchMaker - Full featured MasterServer.  
-
-#### Example PlayerClients:  
-
-MatchMakingClient - Used with MatchMaker. Full featured GUI.  
+  
+MatchMaker -  
+MatchMakingClient -  
