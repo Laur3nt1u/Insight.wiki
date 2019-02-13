@@ -13,6 +13,8 @@ You dont want to manually spawn and destroy games right? A process spawner will 
 Provides support for horizontal scaling. You can setup many virtual servers that all report back to a central authority. Can also be used to provide load balancing.  
 
 ### MatchMaking  
+Group players into a queue. Spawn a game for those players.
+
 
 
 #### Misc:  
