@@ -15,11 +15,8 @@ Provides support for horizontal scaling. You can setup many virtual servers that
 ### MatchMaking  
 Group players into a queue. Spawn a game for those players.
 
-
-
-#### Misc:  
-[Consolation](https://github.com/mminer/consolation) is attached for visual debugging. It can be activated by pressing the ` tilde key. It should be removed before you release your game as it does eat up some resources.
-
 ### Notes:
 -Insight uses Telepathy by default for examples. All Mirror capable transports should* work.  
--Insight will use Port 7000 and Mirror (NetworkManager) will use port 7777+ for examples.
+-Insight will use Port 7000 and Mirror (NetworkManager) will use port 7777+ for examples.  
+
+[Consolation](https://github.com/mminer/consolation) is attached for visual debugging. It can be activated by pressing the ` tilde key. It should be removed before you release your game as it does eat up some resources.
