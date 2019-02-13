@@ -15,7 +15,7 @@ Provides support for horizontal scaling. You can setup many virtual servers that
 ### MatchMaking  
 
 
-### Consolation:  
+#### Misc:  
 [Consolation](https://github.com/mminer/consolation) is attached for visual debugging. It can be activated by pressing the ` tilde key. It should be removed before you release your game as it does eat up some resources.
 
 ### Notes:
